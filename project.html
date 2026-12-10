@@ -12,47 +12,42 @@
 </head>
 
 <body>
-    <div class="py-2 px-4" style="background-color: #f68b42;">
-        <div class="container-fluid px-3 px-xxl-3 d-flex flex-wrap align-items-center justify-content-between gap-2">
+    <div class="py-2 px-2 px-md-4" style="background-color: #f68b42;">
+        <div
+            class="container-fluid px-2 px-xxl-3 d-flex flex-wrap align-items-center justify-content-center justify-content-lg-between gap-2">
 
             <!-- Left Side -->
-            <div class="d-flex align-items-center flex-wrap gap-2 gap-lg-4 my-2">
+            <div class="d-flex align-items-center justify-content-center flex-wrap gap-2 gap-lg-3 my-1">
                 <a href="#"
-                    class="btn btn-sm text-white fw-semibold rounded-pill px-3 py-2 border border-white border-opacity-50"
+                    class="btn btn-sm text-white fw-semibold rounded-pill px-3 py-1 py-sm-2 border border-white border-opacity-50"
                     style="background-color: #0b6d67;">Pay Online</a>
                 <a href="#"
-                    class="btn btn-sm text-white fw-semibold rounded-pill px-3 py-2 border border-white border-opacity-50"
+                    class="btn btn-sm text-white fw-semibold rounded-pill px-3 py-1 py-sm-2 border border-white border-opacity-50"
                     style="background-color: #0b6d67;">International Patients</a>
-                <a href="#" class="d-inline-block gap-4">
-                    <img src="images/jas-health.png" width="55" height="55" alt="JAS Health"
+                <a href="#" class="d-inline-block">
+                    <img src="images/jas-health.png" width="46" height="46" alt="JAS Health"
                         class="rounded-circle object-fit-contain">
                 </a>
             </div>
 
             <!-- Right Side -->
-
-            <div class="d-flex align-items-center flex-wrap gap-3 gap-lg-5">
-                <a href="#" class="d-flex align-items-center gap-2 text-white text-decoration-none fw-semibold large">
-                    <img src="images/logo.png" width="42" height="42" alt="Jaslok Genie App"
+            <div class="d-flex align-items-center justify-content-center flex-wrap gap-3 gap-lg-4">
+                <a href="#" class="d-flex align-items-center gap-2 text-white text-decoration-none fw-semibold small">
+                    <img src="images/logo.png" width="40" height="40" alt="Jaslok Genie App"
                         class="bg-white rounded-1 object-fit-contain">
                     <span>Get Jaslok Genie App</span>
                 </a>
-                <a href="#" class="d-flex align-items-center gap-2 text-white text-decoration-none fw-semibold large ">
-                    <img src="images/scanner.png" width="42" height="42" alt="Scan QR Code"
+                <a href="#" class="d-flex align-items-center gap-2 text-white text-decoration-none fw-semibold small">
+                    <img src="images/scanner.png" width="40" height="40" alt="Scan QR Code"
                         class="bg-white rounded-1 object-fit-contain">
                     <span>Scan for App</span>
                 </a>
-
-
-
-                <!-- <div class="d-flex align-items-center me-3"> -->
                 <a href="tel:08062344444"
-                    class="d-inline-flex align-items-center gap-3 bg-white text-decoration-none fw-semibold rounded-3 px-3 py-2 shadow-sm large"
+                    class="d-inline-flex align-items-center gap-2 bg-white text-decoration-none fw-semibold rounded-3 px-3 py-1 py-sm-2 shadow-sm small"
                     style="color: #d92638;">
-                    <i class="bi bi-truck-front-fill me-2 fs-5"></i>
+                    <i class="bi bi-truck-front-fill fs-5"></i>
                     <span>Emergency No. 080 623 44444</span>
                 </a>
-                <!-- </div> -->
             </div>
 
         </div>
@@ -60,14 +55,14 @@
 
     <!-- Navbar -->
     <nav class="navbar navbar-expand-xl bg-white sticky-top border-bottom shadow-sm py-2">
-        <div class="container-fluid px-3 px-xxl-5">
+        <div class="container-fluid px-2 px-sm-3 px-xxl-5">
             <a class="navbar-brand py-0" href="#">
                 <img src="images/jaslok-logo.png" alt="Jaslok Hospital" height="90" class="w-auto">
             </a>
-            <!-- <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
                 aria-controls="menu" aria-expanded="false" aria-label="Menu">
                 <span class="navbar-toggler-icon"></span>
-            </button> -->
+            </button>
             <div class="collapse navbar-collapse" id="menu">
                 <ul class="navbar-nav ms-auto align-items-xl-center small fw-semibold gap-xxl-1">
                     <li class="nav-item dropdown">
@@ -368,9 +363,8 @@
                         <a class="nav-link text-dark px-1 px-xxl-2 text-nowrap" href="#">Contact</a>
                     </li>
                 </ul>
-                <form class="d-flex align-items-center ms-xl-2 mt-2 mt-xl-0" role="search">
-                    <div class="input-group input-group-sm rounded-pill border bg-light px-2 py-1"
-                        style="width: 190px;">
+                <form class="d-flex align-items-center ms-xl-2 mt-3 mt-xl-0 mb-2 mb-xl-0" role="search">
+                    <div class="input-group input-group-sm rounded-pill border bg-light px-2 py-1 doctor-search-box">
                         <input class="form-control border-0 bg-transparent shadow-none px-2" type="search"
                             placeholder="Search doctor" aria-label="Search doctor">
                         <button class="btn border-0 bg-transparent text-dark p-1" type="submit" aria-label="Search">
@@ -455,9 +449,16 @@
 
 
     <div id="carouselStackedBottom" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
-        <div class="carousel-inner rounded-5">
-
-            <div class="carousel-item-active">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselStackedBottom" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselStackedBottom" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselStackedBottom" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
                 <img src="https://www.jaslokhospital.net/uploads/frontend/slider/home-slider-1789730052.jpeg"
                     class="d-block w-100" alt="Jaslok Hospital Home Care">
             </div>
@@ -470,19 +471,16 @@
                     class="d-block w-100" alt="Jaslok Hospital Third Banner">
             </div>
         </div>
-        <div>
-            <button class="carousel-control-prev" type="button" data-bs-target="#carouselStackedBottom"
-                data-bs-slide="prev">
-
-                <span class="carousel-control-prev-icon"></span>
-            </button>
-
-            <button class="carousel-control-next" type="button" data-bs-target="#carouselStackedBottom"
-                data-bs-slide="next">
-
-                <span class="carousel-control-next-icon"></span>
-            </button>
-        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselStackedBottom" data-bs-slide="prev"
+            aria-label="Previous">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselStackedBottom" data-bs-slide="next"
+            aria-label="Next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
     </div>
 
 
@@ -518,7 +516,7 @@
                     <h2>Specialities</h2>
                     <p>Specialist care across a wide range of departments.</p>
                 </header>
-                <div class="row g-4">
+                <div class="row g-4 justify-content-center">
                     <div class="col-lg-8">
                         <div class="row g-3">
                             <div class="col-6 col-md-3">
@@ -588,8 +586,8 @@
                                 aria-label="Contact Number" required>
                             <input class="form-control mb-3" type="email" placeholder="Email Address"
                                 aria-label="Email Address" required>
-                            <textarea class="form-control mb-3" rows="3" placeholder="Your Note" aria-label="Your Note">
-</textarea>
+                            <textarea class="form-control mb-3" rows="3" placeholder="Your Note"
+                                aria-label="Your Note"></textarea>
                             <button class="btn btn-red w-100">Request Estimate</button>
                             <p class="msg" role="status">
                             </p>
@@ -742,22 +740,24 @@
         <section class="app">
             <div class="container">
                 <div class="row align-items-center g-4">
-                    <div class="col-lg-7">
+                    <div class="col-lg-7 text-center text-lg-start">
                         <h2>Download Jaslok Genie App</h2>
                         <p>Book appointments, check health packages and view reports, bills and insurance details in one
                             place.</p>
-                        <a href="#" class="store">
-                            <i class="bi bi-google-play">
-                            </i>
-                            <span>Get it on<b>Google Play</b>
-                            </span>
-                        </a>
-                        <a href="#" class="store">
-                            <i class="bi bi-apple">
-                            </i>
-                            <span>Download on the<b>App Store</b>
-                            </span>
-                        </a>
+                        <div class="d-flex flex-wrap justify-content-center justify-content-lg-start gap-2">
+                            <a href="#" class="store m-0">
+                                <i class="bi bi-google-play">
+                                </i>
+                                <span>Get it on<b>Google Play</b>
+                                </span>
+                            </a>
+                            <a href="#" class="store m-0">
+                                <i class="bi bi-apple">
+                                </i>
+                                <span>Download on the<b>App Store</b>
+                                </span>
+                            </a>
+                        </div>
                     </div>
                     <div class="col-lg-5 text-center">
                         <div class="mock">
@@ -775,7 +775,7 @@
                     <h2>Health Blogs</h2>
                     <p>Health tips, medical insights and wellness guidance.</p>
                 </header>
-                <div class="row g-4">
+                <div class="row g-4 justify-content-center">
                     <div class="col-md-6 col-lg-4">
                         <a href="#" class="card blog h-100">
                             <div class="thumb" style="--img:url(images/blog1.jpg)">
@@ -863,7 +863,7 @@
                     <p>A super specialty tertiary care charitable trust hospital, registered under the Maharashtra
                         Public Trusts Act, 1950.</p>
                 </div>
-                <div class="col-md-4 social">Follow Us On<br>
+                <div class="col-md-4 social mt-3 mt-md-0">Follow Us On<br>
                     <a href="#" aria-label="facebook">
                         <i class="bi bi-facebook">
                         </i>
@@ -880,11 +880,11 @@
                         <i class="bi bi-linkedin">
                         </i>
                     </a>
-                    <span class="nabh">NABH</span>
+                    <span class="nabh d-inline-block mt-2">NABH</span>
                 </div>
             </div>
             <div class="row g-4">
-                <div class="col-6 col-lg-3">
+                <div class="col-12 col-sm-6 col-lg-3">
                     <h4>Patient Services</h4>
                     <ul>
                         <li>
@@ -913,7 +913,7 @@
                         </li>
                     </ul>
                 </div>
-                <div class="col-6 col-lg-3">
+                <div class="col-12 col-sm-6 col-lg-3">
                     <h4>Helpful Links</h4>
                     <ul>
                         <li>
@@ -939,7 +939,7 @@
                         </li>
                     </ul>
                 </div>
-                <div class="col-6 col-lg-3">
+                <div class="col-12 col-sm-6 col-lg-3">
                     <h4>Know Your Hospital</h4>
                     <ul>
                         <li>
@@ -959,7 +959,7 @@
                         </li>
                     </ul>
                 </div>
-                <div class="col-6 col-lg-3">
+                <div class="col-12 col-sm-6 col-lg-3">
                     <h4>Education & Research</h4>
                     <ul>
                         <li>
@@ -1033,8 +1033,7 @@
                         <input class="form-control mb-3" type="tel" placeholder="Phone No." aria-label="Phone No."
                             required>
                         <textarea class="form-control mb-3" placeholder="Feedback Details"
-                            aria-label="Feedback Details">
-</textarea>
+                            aria-label="Feedback Details"></textarea>
                         <button class="btn btn-red">Submit Feedback</button>
                         <p class="msg" role="status">
                         </p>
