@@ -345,43 +345,37 @@ section {
     color: #fff;
 }
 
-.docs {
-    display: grid;
-    grid-auto-flow: column;
-    grid-auto-columns: 82%;
-    gap: 20px;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    padding-bottom: 16px
+.doc-photo {
+    aspect-ratio: 1 / 0.88;
 }
 
-@media(min-width:576px) {
-    .docs {
-        grid-auto-columns: calc(50% - 10px)
+.doc-photo img {
+    object-position: top center;
+}
+
+.doc-actions {
+    transform: translateX(-50%);
+    z-index: 2;
+    transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+@media (hover: hover) and (min-width: 992px) {
+    .doc-actions {
+        opacity: 0;
+        transform: translate(-50%, 8px);
+    }
+
+    .doc-card:hover .doc-actions,
+    .doc-card:focus-within .doc-actions {
+        opacity: 1;
+        transform: translate(-50%, 0);
     }
 }
 
-@media(min-width:992px) {
-    .docs {
-        grid-auto-columns: calc(25% - 15px)
-    }
+.doc-actions a:hover {
+    filter: brightness(0.92);
 }
 
-.doc {
-    scroll-snap-align: start;
-    text-align: center;
-    border: 1px solid #e2eaf3;
-    border-radius: 12px;
-    overflow: hidden;
-    transition: .25s
-}
-
-.doc:hover {
-    box-shadow: 0 12px 30px #0b4a8b30;
-    transform: translateY(-4px)
-}
-
-.photo,
 .mock {
     position: relative;
     display: grid;
@@ -392,52 +386,12 @@ section {
     overflow: hidden
 }
 
-.photo {
-    height: 260px
-}
-
-.photo img,
 .mock img {
     position: absolute;
     inset: 0;
     width: 100%;
     height: 100%;
     object-fit: cover
-}
-
-.doc h3 {
-    font-size: 1.05rem;
-    margin: 16px 0 2px
-}
-
-.doc p {
-    color: var(--red);
-    font-weight: 600
-}
-
-.acts {
-    display: flex;
-    border-top: 1px solid #e2eaf3
-}
-
-.acts a {
-    flex: 1;
-    padding: 10px;
-    color: var(--blue)
-}
-
-.acts a:hover {
-    background: var(--blue);
-    color: #fff
-}
-
-.arrow {
-    border: 1px solid var(--blue);
-    background: #fff;
-    color: var(--blue);
-    width: 42px;
-    height: 42px;
-    border-radius: 50%
 }
 
 .app {

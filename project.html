@@ -444,6 +444,7 @@
                 <header class="text-center mb-4">
                     <h2>Specialities</h2>
                     <p>Expert medical care across a wide range of specialized departments.</p>
+                    <div class="mx-auto" style="width: 32px; height: 2px; background-color: #196964;"></div>
                 </header>
                 <div class="row g-4 justify-content-center">
                     <div class="col-lg-8">
@@ -603,124 +604,149 @@
         </section>
 
 
-
-        <section>
+        <!-- DOCTOR SECTION -->
+        <section class="py-5">
             <div class="container">
-                <header class="col-12 section-title text-center">
-                    <h2 style="color: #12584b;">Our Doctors</h2>
-                    <p style="color:#111111">Internationally Trained & Highly Experienced Doctors.</p>
+                <header class="text-center mb-4">
+                    <h2 class="fw-semibold mb-2" style="color: #196964;">Our Doctors</h2>
+                    <p class="text-dark fs-6 mb-3">Internationally Trained &amp; Highly Experienced Doctors.</p>
+                    <div class="mx-auto" style="width: 32px; height: 2px; background-color: #196964;"></div>
                 </header>
-                <div class="docs" id="docs">
-                    <article class="doc">
-                        <div class="photo">
-                            <i class="bi bi-person">
-                            </i>
-                            <img src="https://jaslokhospital.net/uploads/images/staff/23fef1eef01d4543cc50d9a5403383c7.jpg"
-                                alt="Dr. Suresh V. Joshi" onerror="this.remove()">
-                        </div>
-                        <h3 style="font-size: 16px;">Dr. Suresh V. Joshi</h3>
-                        <b>Director</b>
-                        <div class="acts">
-                            <a href="#" title="Book appointment" aria-label="Book appointment">
-                                <i class="bi bi-calendar-check">
-                                </i>
-                            </a>
-                            <a href="#" title="Video consultation" aria-label="Video consultation">
-                                <i class="bi bi-camera-video">
-                                </i>
-                            </a>
-                            <a href="#" title="View profile" aria-label="View profile">
-                                <i class="bi bi-person-lines-fill">
-                                </i>
-                            </a>
-                        </div>
-                    </article>
-                    <article class="doc">
-                        <div class="photo">
-                            <i class="bi bi-person">
-                            </i>
-                            <img src="https://jaslokhospital.net/uploads/images/staff/f4c590911e34dd0e236713971860cd16.jpg"
-                                alt="Dr. A. B. Mehta" onerror="this.remove()">
-                        </div>
-                        <h3 style="font-size: 16px;">Dr. A. B. Mehta</h3>
-                        <b>Director</b>
-                        <div class="acts">
-                            <a href="#" title="Book appointment" aria-label="Book appointment">
-                                <i class="bi bi-calendar-check">
-                                </i>
-                            </a>
-                            <a href="#" title="Video consultation" aria-label="Video consultation">
-                                <i class="bi bi-camera-video">
-                                </i>
-                            </a>
-                            <a href="#" title="View profile" aria-label="View profile">
-                                <i class="bi bi-person-lines-fill">
-                                </i>
-                            </a>
-                        </div>
-                    </article>
-                    <article class="doc">
-                        <div class="photo">
-                            <i class="bi bi-person">
-                            </i>
-                            <img src="https://jaslokhospital.net/uploads/images/staff/2ff91a92784bff8acb9e9cb52ad28c47.jpg"
-                                alt="Dr. Aabha Nagral" onerror="this.remove()">
-                        </div>
-                        <h3 style="font-size: 16px;">Dr. Aabha Nagral</h3>
-                        <b>Director</b>
-                        <div class="acts">
-                            <a href="#" title="Book appointment" aria-label="Book appointment">
-                                <i class="bi bi-calendar-check">
-                                </i>
-                            </a>
-                            <a href="#" title="Video consultation" aria-label="Video consultation">
-                                <i class="bi bi-camera-video">
-                                </i>
-                            </a>
-                            <a href="#" title="View profile" aria-label="View profile">
-                                <i class="bi bi-person-lines-fill">
-                                </i>
-                            </a>
-                        </div>
-                    </article>
-                    <article class="doc">
-                        <div class="photo">
-                            <i class="bi bi-person">
-                            </i>
-                            <img src="https://jaslokhospital.net/uploads/images/staff/9ec285f468b6985caa56ee0afe47ee61.jpg"
-                                alt="Dr. Paresh Doshi" onerror="this.remove()">
-                        </div>
-                        <h3 style="font-size: 16px;">Dr. Paresh Doshi</h3>
-                        <b>Director</b>
-                        <div class="acts">
-                            <a href="#" title="Book appointment" aria-label="Book appointment">
-                                <i class="bi bi-calendar-check">
-                                </i>
-                            </a>
-                            <a href="#" title="Video consultation" aria-label="Video consultation">
-                                <i class="bi bi-camera-video">
-                                </i>
-                            </a>
-                            <a href="#" title="View profile" aria-label="View profile">
-                                <i class="bi bi-person-lines-fill">
-                                </i>
-                            </a>
-                        </div>
-                    </article>
-                </div>
-                <div class="text-center d-lg-none">
-                    <button class="arrow" data-move="-1" aria-label="Previous">
-                        <i class="bi bi-chevron-left">
-                        </i>
-                    </button> <button class="arrow" data-move="1" aria-label="Next">
-                        <i class="bi bi-chevron-right">
-                        </i>
-                    </button>
+
+                <div class="row g-4" id="docs">
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <article class="doc-card text-center">
+                            <div class="doc-photo position-relative overflow-hidden bg-light d-flex align-items-center justify-content-center"
+                                style="border: 3px solid #12584b;">
+                                <i class="bi bi-person fs-1 text-secondary"></i>
+                                <img src="https://jaslokhospital.net/uploads/images/staff/23fef1eef01d4543cc50d9a5403383c7.jpg"
+                                    alt="Dr. Suresh V. Joshi"
+                                    class="w-100 h-100 object-fit-cover position-absolute top-0 start-0"
+                                    onerror="this.remove()">
+                                <div class="doc-actions position-absolute bottom-0 start-50 d-flex gap-2 pb-3">
+                                    <a href="#" title="Book appointment" aria-label="Book appointment"
+                                        class="btn btn-sm rounded-circle text-white d-flex align-items-center justify-content-center shadow-sm"
+                                        style="width: 36px; height: 36px; background-color: #ff914d;">
+                                        <i class="bi bi-calendar-event-fill"></i>
+                                    </a>
+                                    <a href="#" title="Video consultation" aria-label="Video consultation"
+                                        class="btn btn-sm rounded-circle text-white d-flex align-items-center justify-content-center shadow-sm"
+                                        style="width: 36px; height: 36px; background-color: #ff914d;">
+                                        <i class="bi bi-camera-video-fill"></i>
+                                    </a>
+                                    <a href="#" title="View profile" aria-label="View profile"
+                                        class="btn btn-sm rounded-circle text-white d-flex align-items-center justify-content-center shadow-sm"
+                                        style="width: 36px; height: 36px; background-color: #ff914d;">
+                                        <i class="bi bi-person-fill"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <h3 class="fs-6 fw-semibold mt-2 mb-0" style="color: #12584b;">Dr. Suresh V. Joshi</h3>
+                            <p class="fw-bold fs-6 mb-0" style="color: #12584b;">Director</p>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <article class="doc-card text-center">
+                            <div class="doc-photo position-relative overflow-hidden bg-light d-flex align-items-center justify-content-center"
+                                style="border: 3px solid #12584b;">
+                                <i class="bi bi-person fs-1 text-secondary"></i>
+                                <img src="https://jaslokhospital.net/uploads/images/staff/f4c590911e34dd0e236713971860cd16.jpg"
+                                    alt="Dr. A. B. Mehta"
+                                    class="w-100 h-100 object-fit-cover position-absolute top-0 start-0"
+                                    onerror="this.remove()">
+                                <div class="doc-actions position-absolute bottom-0 start-50 d-flex gap-2 pb-3">
+                                    <a href="#" title="Book appointment" aria-label="Book appointment"
+                                        class="btn btn-sm rounded-circle text-white d-flex align-items-center justify-content-center shadow-sm"
+                                        style="width: 36px; height: 36px; background-color: #ff914d;">
+                                        <i class="bi bi-calendar-event-fill"></i>
+                                    </a>
+                                    <a href="#" title="Video consultation" aria-label="Video consultation"
+                                        class="btn btn-sm rounded-circle text-white d-flex align-items-center justify-content-center shadow-sm"
+                                        style="width: 36px; height: 36px; background-color: #ff914d;">
+                                        <i class="bi bi-camera-video-fill"></i>
+                                    </a>
+                                    <a href="#" title="View profile" aria-label="View profile"
+                                        class="btn btn-sm rounded-circle text-white d-flex align-items-center justify-content-center shadow-sm"
+                                        style="width: 36px; height: 36px; background-color: #ff914d;">
+                                        <i class="bi bi-person-fill"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <h3 class="fs-6 fw-semibold  mt-2 mb-0" style="color: #12584b;">Dr. A. B. Mehta</h3>
+                            <p class="fw-bold fs-6 mb-0" style="color: #12584b;">Director</p>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <article class="doc-card text-center">
+                            <div class="doc-photo position-relative overflow-hidden bg-light d-flex align-items-center justify-content-center"
+                                style="border: 3px solid #12584b;">
+                                <i class="bi bi-person fs-1 text-secondary"></i>
+                                <img src="https://jaslokhospital.net/uploads/images/staff/2ff91a92784bff8acb9e9cb52ad28c47.jpg"
+                                    alt="Dr. Aabha Nagral"
+                                    class="w-100 h-100 object-fit-cover position-absolute top-0 start-0"
+                                    onerror="this.remove()">
+                                <div class="doc-actions position-absolute bottom-0 start-50 d-flex gap-2 pb-3">
+                                    <a href="#" title="Book appointment" aria-label="Book appointment"
+                                        class="btn btn-sm rounded-circle text-white d-flex align-items-center justify-content-center shadow-sm"
+                                        style="width: 36px; height: 36px; background-color: #ff914d;">
+                                        <i class="bi bi-calendar-event-fill"></i>
+                                    </a>
+                                    <a href="#" title="Video consultation" aria-label="Video consultation"
+                                        class="btn btn-sm rounded-circle text-white d-flex align-items-center justify-content-center shadow-sm"
+                                        style="width: 36px; height: 36px; background-color: #ff914d;">
+                                        <i class="bi bi-camera-video-fill"></i>
+                                    </a>
+                                    <a href="#" title="View profile" aria-label="View profile"
+                                        class="btn btn-sm rounded-circle text-white d-flex align-items-center justify-content-center shadow-sm"
+                                        style="width: 36px; height: 36px; background-color: #ff914d;">
+                                        <i class="bi bi-person-fill"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <h3 class="fs-6 fw-semibold  mt-2 mb-0" style="color: #12584b;">Dr. Aabha Nagral</h3>
+                            <p class="fw-bold fs-6 mb-0" style="color: #12584b;">Director</p>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <article class="doc-card text-center">
+                            <div class="doc-photo position-relative overflow-hidden bg-light d-flex align-items-center justify-content-center"
+                                style="border: 3px solid #12584b;">
+                                <i class="bi bi-person fs-1 text-secondary"></i>
+                                <img src="https://jaslokhospital.net/uploads/images/staff/9ec285f468b6985caa56ee0afe47ee61.jpg"
+                                    alt="Dr. Paresh Doshi"
+                                    class="w-100 h-100 object-fit-cover position-absolute top-0 start-0"
+                                    onerror="this.remove()">
+                                <div class="doc-actions position-absolute bottom-0 start-50 d-flex gap-2 pb-3">
+                                    <a href="#" title="Book appointment" aria-label="Book appointment"
+                                        class="btn btn-sm rounded-circle text-white d-flex align-items-center justify-content-center shadow-sm"
+                                        style="width: 36px; height: 36px; background-color: #ff914d;">
+                                        <i class="bi bi-calendar-event-fill"></i>
+                                    </a>
+                                    <a href="#" title="Video consultation" aria-label="Video consultation"
+                                        class="btn btn-sm rounded-circle text-white d-flex align-items-center justify-content-center shadow-sm"
+                                        style="width: 36px; height: 36px; background-color: #ff914d;">
+                                        <i class="bi bi-camera-video-fill"></i>
+                                    </a>
+                                    <a href="#" title="View profile" aria-label="View profile"
+                                        class="btn btn-sm rounded-circle text-white d-flex align-items-center justify-content-center shadow-sm"
+                                        style="width: 36px; height: 36px; background-color: #ff914d;">
+                                        <i class="bi bi-person-fill"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <h3 class="fs-6 fw-semibold  mt-2 mb-0" style="color: #12584b;">Dr. Paresh Doshi</h3>
+                            <p class="fw-bold fs-6 mb-0" style="color: #12584b;">Director</p>
+                        </article>
+                    </div>
                 </div>
             </div>
         </section>
 
 
+        <!-- DOWNLOAD APP SECTION -->
 
         <section class="app">
             <div class="container">
@@ -800,36 +826,37 @@
         </section>
     </main>
 
-    <!-- Fixed Bottom Quick Action Bar -->
-    <div class="quick-bar fixed-bottom text-white shadow py-2" style="background-color: #ff914d;">
-        <div class="container-fluid px-1 px-md-4">
+    <!-- FIXED FOOTER -->
+
+    <div class="quick-bar fixed-bottom text-white shadow py-3" style="background-color: #ff914d;">
+        <div class="container-fluid px-1 px-md-3">
             <div class="row g-0 text-center align-items-center">
                 <div class="col-3">
                     <a href="#"
                         class="d-flex flex-column align-items-center justify-content-center text-white text-decoration-none py-1">
-                        <i class="bi bi-person-fill fs-4 lh-1 mb-1"></i>
-                        <span class="fw-semibold">Doctors</span>
+                        <i class="bi-person-fill fs-1 lh-1 mb-1"></i>
+                        <span class="fw-semibold fs-5">Doctors</span>
                     </a>
                 </div>
                 <div class="col-3">
                     <a href="#"
                         class="d-flex flex-column align-items-center justify-content-center text-white text-decoration-none py-1">
-                        <i class="bi bi-calendar-week-fill fs-4 lh-1 mb-1"></i>
-                        <span class="fw-semibold">Book an Appointment</span>
+                        <i class="bi-calendar-week-fill fs-1 lh-1 mb-1"></i>
+                        <span class="fw-semibold fs-5">Book an Appointment</span>
                     </a>
                 </div>
                 <div class="col-3">
                     <a href="#"
                         class="d-flex flex-column align-items-center justify-content-center text-white text-decoration-none py-1">
-                        <i class="bi bi-camera-video-fill fs-4 lh-1 mb-1"></i>
-                        <span class="fw-semibold">Video Consultation</span>
+                        <i class="bi-camera-video-fill fs-1 lh-1 mb-1"></i>
+                        <span class="fw-semibold fs-5">Video Consultation</span>
                     </a>
                 </div>
                 <div class="col-3">
                     <a href="#" data-bs-toggle="modal" data-bs-target="#calls"
                         class="d-flex flex-column align-items-center justify-content-center text-white text-decoration-none py-1">
-                        <i class="bi bi-telephone-fill fs-4 lh-1 mb-1"></i>
-                        <span class="fw-semibold">Call</span>
+                        <i class="bi-telephone-fill fs-1 lh-1 mb-1"></i>
+                        <span class="fw-semibold fs-5">Call</span>
                     </a>
                 </div>
             </div>
