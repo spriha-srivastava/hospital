@@ -341,19 +341,8 @@ section {
 }
 
 .stats {
-    background: var(--blue);
+    background: #ff914d;
     color: #fff;
-    padding: 44px 0
-}
-
-.stats i {
-    font-size: 34px;
-    display: block
-}
-
-.stats strong {
-    font-size: clamp(1.6rem, 4vw, 2.4rem);
-    display: block
 }
 
 .docs {
@@ -521,32 +510,25 @@ section {
     color: var(--red)
 }
 
-.quick {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    background: var(--red)
+.quick-bar span {
+    font-size: 11px;
+    line-height: 1.2;
 }
 
-.quick a {
-    color: #fff;
-    padding: 18px 6px;
-    text-align: center;
-    border-right: 1px solid #fff4
+@media (min-width: 576px) {
+    .quick-bar span {
+        font-size: 14px;
+    }
 }
 
-.quick a:hover {
-    background: var(--dark)
-}
-
-.quick i {
-    font-size: 24px;
-    display: block
+.quick-bar a:hover {
+    opacity: 0.85;
 }
 
 footer {
     background: var(--dark);
     color: #cfdcea;
-    padding: 48px 0 20px;
+    padding: 48px 0 92px;
     font-size: 13.5px
 }
 
@@ -613,23 +595,6 @@ footer h4 {
         display: none
     }
 
-    .quick {
-        position: sticky;
-        bottom: 0;
-        z-index: 1010
-    }
-
-    .quick a {
-        font-size: 10.5px;
-        padding: 8px 4px;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        gap: 2px;
-        line-height: 1.2
-    }
-
     .spec {
         min-height: 125px;
         padding: 12px 8px
@@ -637,10 +602,6 @@ footer h4 {
 
     .spec i {
         font-size: 28px
-    }
-
-    .quick i {
-        font-size: 19px
     }
 }
 
