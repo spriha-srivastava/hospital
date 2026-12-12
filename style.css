@@ -110,6 +110,10 @@ section {
     padding-left: 26px;
 }
 
+.nav-item.dropdown.show > .nav-link {
+    color: red !important;
+}
+
 
 @media (min-width: 1200px) {
 
