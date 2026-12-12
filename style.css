@@ -364,57 +364,12 @@ section {
 }
 
 footer {
-    background: var(--dark);
-    color: #cfdcea;
-    padding: 48px 0 110px;
-    font-size: 13.5px
-}
-
-footer a {
-    color: #cfdcea
+    background-color: #195e56;
+    padding-bottom: 110px;
 }
 
 footer a:hover {
-    color: #fff;
-    text-decoration: underline
-}
-
-footer ul {
-    list-style: none;
-    padding: 0
-}
-
-footer li {
-    margin-bottom: 7px
-}
-
-footer h4 {
-    font-size: 1rem;
-    color: #fff
-}
-
-.brand {
-    font-size: 1.6rem;
-    font-weight: 700;
-    color: #fff
-}
-
-.social i {
-    font-size: 22px;
-    margin-right: 14px
-}
-
-.nabh {
-    border: 1px solid;
-    padding: 5px 10px;
-    border-radius: 6px
-}
-
-.copy {
-    border-top: 1px solid #fff2;
-    padding-top: 16px;
-    text-align: center;
-    margin: 0
+    color: #ff914d !important;
 }
 
 @media(max-width:1199px) {

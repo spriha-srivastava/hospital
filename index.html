@@ -459,7 +459,7 @@
 
                 <div class="row g-4 align-items-stretch">
                     <!-- Specialties 2-column horizontal cards -->
-                    <div class="col-lg-8">
+                    <div class="col-lg-7 col-xl-8">
                         <div class="row g-3 g-md-4">
                             <div class="col-12 col-sm-6">
                                 <a href="#"
@@ -608,7 +608,7 @@
                     </div>
 
                     <!-- Get an Estimate Form Card -->
-                    <div class="col-lg-4">
+                    <div class="col-lg-5 col-xl-4">
                         <form class="card border-0 shadow rounded-4 p-4 h-100 bg-white demo">
                             <h3 class="fw-bold fs-4 mb-3" style="color: #196964;">Get an Estimate</h3>
                             <div class="row g-2 mb-3">
@@ -637,8 +637,32 @@
                                 <textarea id="estNote" class="form-control form-control-sm rounded-3 py-2" rows="3"
                                     placeholder="Tell us about your requirement..."></textarea>
                             </div>
-                            <button type="submit" class="btn w-100 text-white fw-semibold rounded-3 py-2 mt-auto"
-                                style="background-color: #196964;">Request Estimate</button>
+                            <div
+                                class="bg-light border rounded-2 px-3 py-2 mb-3 d-flex align-items-center justify-content-between gap-2">
+                                <div class="form-check d-flex align-items-center gap-2 mb-0">
+                                    <input class="form-check-input mt-0 border-2 border-secondary" type="checkbox"
+                                        id="estRobot" style="width: 22px; height: 22px;" required>
+                                    <label class="form-check-label small fw-medium text-dark" for="estRobot">I'm
+                                        not
+                                        a robot</label>
+                                </div>
+                                <div class="text-center lh-1 flex-shrink-0">
+                                    <svg width="26" height="26" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                                        <path d="M16 5a11 11 0 0 1 9.8 6l-3.2 1.8A7.3 7.3 0 0 0 16 8.7V5z"
+                                            fill="#4285f4" />
+                                        <path d="M27 16a11 11 0 0 1-11 11v-3.7a7.3 7.3 0 0 0 7.3-7.3H27z"
+                                            fill="#4285f4" />
+                                        <path d="M16 27A11 11 0 0 1 6.2 21l3.2-1.8A7.3 7.3 0 0 0 16 23.3V27z"
+                                            fill="#9aa0a6" />
+                                        <path d="M5 16A11 11 0 0 1 16 5v3.7A7.3 7.3 0 0 0 8.7 16H5z" fill="#757575" />
+                                        <polygon points="27,6 27,13 20,12" fill="#4285f4" />
+                                        <polygon points="5,26 5,19 12,20" fill="#757575" />
+                                    </svg>
+                                    <span class="d-block text-muted mt-1" style="font-size: 9px;">reCAPTCHA</span>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn w-100 text-white fw-semibold rounded-pill py-2 mt-auto"
+                                style="background-color: #ff914d;">Request Estimate</button>
                             <p class="msg small text-success mt-2 mb-0" role="status"></p>
                         </form>
                     </div>
@@ -1171,7 +1195,7 @@
         </section>
     </main>
 
-    <!-- FIXED FOOTER -->
+    <!-- FIXED RESPONSIVE FOOTER -->
     <div class="quick-bar fixed-bottom text-white shadow py-2 py-md-3" style="background-color: #ff914d;">
         <div class="container-fluid px-1 px-md-3">
             <div class="row g-0 text-center align-items-center">
@@ -1207,163 +1231,162 @@
         </div>
     </div>
 
-    <!-- Floating Chat Button -->
-    <button type="button" data-bs-toggle="modal" data-bs-target="#feedback" aria-label="Chat or Feedback"
-        class="btn position-fixed rounded-circle border border-2 border-white shadow d-flex align-items-center justify-content-center p-0"
-        style="width: 46px; height: 46px; bottom: 72px; right: 16px; background-color: #0b7a6f; z-index: 1035;">
-        <i class="bi bi-chat-dots-fill text-white fs-5"></i>
-    </button>
 
-
-    <footer>
+    <!-- FOOTER -->
+    <footer class="text-white pt-5">
         <div class="container">
-            <div class="row g-4 mb-4">
-                <div class="col-lg-5">
-                    <p class="brand">Jaslok Hospital</p>
-                    <p>
-                        <i class="bi bi-geo-alt">
-                        </i> 15, Dr. G. Deshmukh Marg, Mumbai - 400026<br>
-                        <i class="bi bi-envelope">
-                        </i> <a href="mailto:appointments@jaslokhospital.net">appointments@jaslokhospital.net</a>
+            <div class="row g-4 g-lg-5">
+                <!-- Column 1: Logo, Contact, Trust Info, Social & NABH -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="bg-white rounded-3 px-3 py-2 d-inline-block mb-3 shadow-sm">
+                        <img src="images/jaslok-logo.png" alt="Jaslok Hospital" height="58" class="w-auto">
+                    </div>
+
+                    <div class="d-flex align-items-start gap-2 mb-2 small">
+                        <i class="bi bi-geo-alt-fill fs-6 flex-shrink-0 mt-1" style="color: #ff914d;"></i>
+                        <span>15, Dr. G. Deshmukh Marg, Mumbai - 400026</span>
+                    </div>
+
+                    <div class="d-flex align-items-center gap-2 mb-3 small">
+                        <i class="bi bi-envelope-fill fs-6 flex-shrink-0" style="color: #ff914d;"></i>
+                        <a href="mailto:appointments@jaslokhospital.net"
+                            class="text-white text-decoration-none text-break">appointments@jaslokhospital.net</a>
+                    </div>
+
+                    <p class="small mb-3">
+                        <strong class="text-white">Emergency No.:</strong>
+                        <a href="tel:08062344444" class="text-white text-decoration-none">08062344444</a>
                     </p>
-                </div>
-                <div class="col-lg-7">
-                    <p>
-                        <b>Emergency No.:</b> <a href="tel:08062344444">08062344444</a>
-                        <br>
-                        <b>Appointment</b> (Mon to Sun, 8 AM to 8 PM): <a href="tel:09930192000">09930192000</a>, <a
-                            href="tel:9013006006">90130 06006</a>, <a href="tel:9920166688">99201 66688</a> (24×7)<br>
-                        <b>Boardline:</b> <a href="tel:02240173333">02240173333</a>, <a
-                            href="tel:02266573333">02266573333</a>
+
+                    <div class="small mb-3">
+                        <strong class="d-block text-white">Appointment Number:</strong>
+                        <span class="d-block mb-1">(Mon to Sun - 8:00 AM to 8:00 PM)</span>
+                        <a href="tel:09930192000" class="d-block text-white text-decoration-none">09930192000</a>
+                        <a href="tel:9013006006" class="d-block text-white text-decoration-none">90130 06006</a>
+                        <a href="tel:9920166688" class="d-block text-white text-decoration-none">99201 66688
+                            (24&times;7)</a>
+                    </div>
+
+                    <p class="small mb-3">
+                        <strong class="text-white">Boardline Number:</strong>
+                        <a href="tel:02240173333" class="text-white text-decoration-none">02240173333</a>,
+                        <a href="tel:02266573333" class="text-white text-decoration-none">02266573333</a>
                     </p>
+
+                    <p class="small opacity-90 lh-base mb-3">
+                        Jaslok Hospital and Research Centre is a Super Specialty Tertiary Care Charitable Trust
+                        Hospital, registered under Maharashtra Public Trusts Act, 1950.
+                    </p>
+
+                    <div class="mb-3">
+                        <strong class="d-block small text-white mb-2">Follow Us On</strong>
+                        <div class="d-flex align-items-center gap-3">
+                            <a href="#" aria-label="Facebook" class="text-white fs-5"><i class="bi bi-facebook"></i></a>
+                            <a href="#" aria-label="Instagram" class="text-white fs-5"><i
+                                    class="bi bi-instagram"></i></a>
+                            <a href="#" aria-label="YouTube" class="text-white fs-5"><i class="bi bi-youtube"></i></a>
+                            <a href="#" aria-label="LinkedIn" class="text-white fs-5"><i class="bi bi-linkedin"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-1 p-1 d-inline-flex align-items-center justify-content-center shadow-sm"
+                        style="width: 68px; height: 68px;" title="NABH Accredited">
+                        <svg width="58" height="58" viewBox="0 0 64 64" fill="none" aria-label="NABH Accredited">
+                            <circle cx="32" cy="32" r="27" stroke="#d91e49" stroke-width="5" />
+                            <circle cx="32" cy="32" r="19" stroke="#0b77b8" stroke-width="3" />
+                            <path d="M23 35c3-8 15-8 18 0" stroke="#0b77b8" stroke-width="3" stroke-linecap="round" />
+                            <text x="32" y="45" text-anchor="middle" fill="#d91e49" font-size="9" font-weight="700"
+                                font-family="Arial, sans-serif">NABH</text>
+                        </svg>
+                    </div>
                 </div>
-            </div>
-            <div class="row align-items-center mb-4">
-                <div class="col-md-8">
-                    <p>A super specialty tertiary care charitable trust hospital, registered under the Maharashtra
-                        Public Trusts Act, 1950.</p>
-                </div>
-                <div class="col-md-4 social mt-3 mt-md-0">Follow Us On<br>
-                    <a href="#" aria-label="facebook">
-                        <i class="bi bi-facebook">
-                        </i>
-                    </a>
-                    <a href="#" aria-label="instagram">
-                        <i class="bi bi-instagram">
-                        </i>
-                    </a>
-                    <a href="#" aria-label="youtube">
-                        <i class="bi bi-youtube">
-                        </i>
-                    </a>
-                    <a href="#" aria-label="linkedin">
-                        <i class="bi bi-linkedin">
-                        </i>
-                    </a>
-                    <span class="nabh d-inline-block mt-2">NABH</span>
-                </div>
-            </div>
-            <div class="row g-4">
-                <div class="col-12 col-sm-6 col-lg-3">
-                    <h4>Patient Services</h4>
-                    <ul>
-                        <li>
-                            <a href="#">Find A Doctor</a>
+
+                <!-- Column 2: Patient Services + Helpful Links -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <h4 class="fs-5 fw-bold text-white border-start border-3 ps-2 mb-3"
+                        style="border-color: #ff914d !important;">Patient Services</h4>
+                    <ul class="list-unstyled small mb-4">
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">&bull;&nbsp; Find A
+                                Doctor</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">&bull;&nbsp; Book an
+                                Appointment</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">&bull;&nbsp; Request Video
+                                Consultation</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">&bull;&nbsp; Download
+                                Reports</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">&bull;&nbsp; Health
+                                Check</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">&bull;&nbsp; Share
+                                Feedback</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">&bull;&nbsp; International
+                                Patients</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">&bull;&nbsp; Patients
+                                Rights &amp; Responsibilities</a></li>
+                    </ul>
+
+                    <h4 class="fs-5 fw-bold text-white border-start border-3 ps-2 mb-3 mt-4"
+                        style="border-color: #ff914d !important;">Helpful Links</h4>
+                    <ul class="list-unstyled small mb-0">
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">&bull;&nbsp; Blogs</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">&bull;&nbsp; Sitemap</a>
                         </li>
-                        <li>
-                            <a href="#">Book an Appointment</a>
-                        </li>
-                        <li>
-                            <a href="#">Request Video Consultation</a>
-                        </li>
-                        <li>
-                            <a href="#">Download Reports</a>
-                        </li>
-                        <li>
-                            <a href="#">Health Check</a>
-                        </li>
-                        <li>
-                            <a href="#">Share Feedback</a>
-                        </li>
-                        <li>
-                            <a href="#">International Patients</a>
-                        </li>
-                        <li>
-                            <a href="#">Patients Rights & Responsibilities</a>
-                        </li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">&bull;&nbsp; Privacy
+                                Policy</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">&bull;&nbsp; Terms and
+                                Conditions</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">&bull;&nbsp; Information on
+                                Consumables</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">&bull;&nbsp; Information on
+                                Implants</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">&bull;&nbsp; NPPA
+                                Notification</a></li>
                     </ul>
                 </div>
-                <div class="col-12 col-sm-6 col-lg-3">
-                    <h4>Helpful Links</h4>
-                    <ul>
-                        <li>
-                            <a href="#">Blogs</a>
+
+                <!-- Column 3: Know Your Hospital + Education & Research -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <h4 class="fs-5 fw-bold text-white border-start border-3 ps-2 mb-3"
+                        style="border-color: #ff914d !important;">Know Your Hospital</h4>
+                    <ul class="list-unstyled small mb-4">
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">&bull;&nbsp; Overview</a>
                         </li>
-                        <li>
-                            <a href="#">Sitemap</a>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">&bull;&nbsp; Corporate
+                                Profile</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">&bull;&nbsp; Vision &amp;
+                                Mission</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">&bull;&nbsp; Specialty
+                                Clinics</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">&bull;&nbsp; Media &amp;
+                                Gallery</a></li>
+                    </ul>
+
+                    <h4 class="fs-5 fw-bold text-white border-start border-3 ps-2 mb-3 mt-4"
+                        style="border-color: #ff914d !important;">Education &amp; Research</h4>
+                    <ul class="list-unstyled small mb-0">
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">&bull;&nbsp; DNB
+                                Program</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">&bull;&nbsp; Fellowship</a>
                         </li>
-                        <li>
-                            <a href="#">Privacy Policy</a>
-                        </li>
-                        <li>
-                            <a href="#">Terms and Conditions</a>
-                        </li>
-                        <li>
-                            <a href="#">Information on Consumables</a>
-                        </li>
-                        <li>
-                            <a href="#">Information on Implants</a>
-                        </li>
-                        <li>
-                            <a href="#">NPPA Notification</a>
-                        </li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">&bull;&nbsp; Research
+                                Paper</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">&bull;&nbsp;
+                                Publication</a></li>
                     </ul>
                 </div>
-                <div class="col-12 col-sm-6 col-lg-3">
-                    <h4>Know Your Hospital</h4>
-                    <ul>
-                        <li>
-                            <a href="#">Overview</a>
-                        </li>
-                        <li>
-                            <a href="#">Corporate Profile</a>
-                        </li>
-                        <li>
-                            <a href="#">Vision & Mission</a>
-                        </li>
-                        <li>
-                            <a href="#">Specialty Clinics</a>
-                        </li>
-                        <li>
-                            <a href="#">Media & Gallery</a>
-                        </li>
-                    </ul>
-                </div>
-                <div class="col-12 col-sm-6 col-lg-3">
-                    <h4>Education & Research</h4>
-                    <ul>
-                        <li>
-                            <a href="#">DNB Program</a>
-                        </li>
-                        <li>
-                            <a href="#">Fellowship</a>
-                        </li>
-                        <li>
-                            <a href="#">Research Paper</a>
-                        </li>
-                        <li>
-                            <a href="#">Publication</a>
-                        </li>
-                    </ul>
+
+                <!-- Column 4: Orange Pill Action Buttons -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="d-flex flex-column gap-3">
+                        <a href="#" class="btn text-white fw-semibold rounded-pill py-3 px-4 text-center shadow-sm"
+                            style="background-color: #ff914d;">Download Coffee Table Book</a>
+                        <button type="button" data-bs-toggle="modal" data-bs-target="#feedback"
+                            class="btn text-white fw-semibold rounded-pill py-3 px-4 text-center shadow-sm"
+                            style="background-color: #ff914d;">Share Your Feedback</button>
+                        <a href="#" class="btn text-white fw-semibold rounded-pill py-3 px-4 text-center shadow-sm"
+                            style="background-color: #ff914d;">Hospital Billing and Charges</a>
+                    </div>
                 </div>
             </div>
-            <div class="d-flex flex-wrap gap-2 my-4">
-                <a class="btn btn-outline-light" href="#">Download Coffee Table Book</a>
-                <button class="btn btn-outline-light" data-bs-toggle="modal" data-bs-target="#feedback">Share Your
-                    Feedback</button>
-                <a class="btn btn-outline-light" href="#">Hospital Billing and Charges</a>
-            </div>
-            <p class="copy">Demo recreation for design practice. Not the official Jaslok Hospital website.</p>
         </div>
     </footer>
     <div class="modal fade" id="calls" tabindex="-1" aria-label="Contact Numbers">
