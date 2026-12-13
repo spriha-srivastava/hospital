@@ -1,49 +1,85 @@
 :root {
-    --blue: #0b4a8b;
-    --dark: #062c54;
-    --red: #c8102e;
-    --soft: #f3f7fb
+    --brand-blue: #0b4a8b;
+    --brand-red: #c8102e;
+    --brand-orange: #f68b42;
+    --brand-orange-accent: #ff914d;
+    --brand-teal: #196964;
+    --brand-teal-dark: #0b6d67;
+    --brand-teal-deep: #12584b;
+    --brand-teal-badge: #34847a;
+    --footer-bg: #195e56;
+    --soft-bg: #f3f7fb;
+    --emergency-red: #d92638;
+    --app-heading-navy: #051d33;
+    --app-play-green: #0d9e77;
+    --app-store-navy: #061c33;
+    --app-teal: #0b8e6b;
+    --app-metric-red: #e84848;
 }
 
 body {
     font-family: Poppins, Arial, sans-serif;
     color: #333;
     font-size: 15px;
-    overflow-x: clip
+    overflow-x: clip;
 }
 
 a {
-    text-decoration: none
+    text-decoration: none;
 }
 
-h2 {
-    color: var(--blue);
-    font-weight: 700
+/* Shared section header styling */
+.section-heading {
+    color: var(--brand-teal);
 }
 
-section {
-    padding: 64px 0
+.section-divider {
+    width: 32px;
+    height: 2px;
+    background-color: var(--brand-teal);
 }
 
-.soft {
-    background: var(--soft)
+/* Shared accent buttons & form feedback */
+.btn-accent-orange {
+    background-color: var(--brand-orange-accent);
 }
 
-.btn-red {
-    background: var(--red);
+.btn-accent-red {
+    background-color: var(--brand-red);
     color: #fff;
-    padding: 10px 24px
+    padding: 10px 24px;
 }
 
-.btn-red:hover {
-    background: #9f0c24;
-    color: #fff
+.btn-accent-red:hover {
+    background-color: #9f0c24;
+    color: #fff;
 }
 
-/* ================= NAVBAR & DROPDOWN MENU ================= */
+.form-status-msg {
+    margin: 10px 0 0;
+    font-size: 13px;
+}
 
+/* ==========================================================================
+   2. TOP UTILITY BAR
+   ========================================================================== */
+.top-utility-bar {
+    background-color: var(--brand-orange);
+}
+
+.top-bar-pill-btn {
+    background-color: var(--brand-teal-dark);
+}
+
+.top-bar-emergency-btn {
+    color: var(--emergency-red);
+}
+
+/* ==========================================================================
+   3. NAVBAR & DROPDOWN MENUS
+   ========================================================================== */
 .navbar-logo {
-    height: 52px;
+    height: clamp(35px, 7vw, 80px);
 }
 
 .doctor-search-box {
@@ -51,36 +87,16 @@ section {
     max-width: 280px;
 }
 
-@media (min-width: 768px) {
-    .navbar-logo {
-        height: 66px;
-    }
-}
-
-@media (min-width: 1200px) {
-    .navbar-logo {
-        height: 80px;
-    }
-
-    .doctor-search-box {
-        width: 190px;
-    }
-}
-
 .dropdown-menu {
     border: none;
-    border-top: 3px solid var(--soft);
+    border-top: 3px solid var(--soft-bg);
     background-color: #ffffff;
     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
-
     min-width: 260px;
     padding: 10px 0;
-
     border-radius: 0 0 8px 8px;
-
     max-height: 70vh;
     overflow-y: auto;
-
     font-size: 15px;
 }
 
@@ -88,89 +104,60 @@ section {
     border-bottom: 1px solid #dee2e6;
 }
 
-
 .dropdown-menu .dropdown-item {
     padding: 10px 20px;
-
     color: #131313;
     font-size: 14px;
     font-weight: 450;
-
     white-space: normal;
-
     transition: all 0.2s ease;
 }
 
-
-
 .dropdown-menu .dropdown-item:hover {
     background-color: #fff3ec;
-    color: var(--blue, #08766f);
-
+    color: var(--brand-blue);
     padding-left: 26px;
 }
 
-.nav-item.dropdown.show > .nav-link {
-    color: red !important;
-}
-
-
 @media (min-width: 1200px) {
+    .doctor-search-box {
+        width: 190px;
+    }
 
+    /* Smooth hover/focus dropdown reveal on desktop */
     .navbar .nav-item.dropdown>.dropdown-menu {
         display: block;
-
         opacity: 0;
         visibility: hidden;
         pointer-events: none;
-
         transform: translateY(10px);
-
         transition: opacity 0.25s ease,
             transform 0.25s ease,
             visibility 0.25s ease;
     }
-
-    /* Cursor hover */
 
     .navbar .nav-item.dropdown:hover>.dropdown-menu,
     .navbar .nav-item.dropdown:focus-within>.dropdown-menu {
         opacity: 1;
         visibility: visible;
         pointer-events: auto;
-
         transform: translateY(0);
-    }
-
-    /* Mega menu display */
-
-    .navbar .nav-item.dropdown>.dropdown-menu.mega,
-    .navbar .nav-item.dropdown>.dropdown-menu.mega.show {
-        display: grid;
-        grid-template-columns: repeat(4, 1fr);
-        left: 0;
-        right: 0;
-        width: 100%;
     }
 }
 
-
-/* ================= MOBILE DROPDOWN ================= */
-
 @media (max-width: 1199px) {
+    .navbar-collapse {
+        max-height: 70vh;
+        overflow-y: auto;
+    }
 
     .navbar-collapse .dropdown-menu {
         position: static;
         box-shadow: none;
-        border-top: 2px solid #f68b42;
+        border-top: 2px solid var(--brand-orange);
         max-height: 280px;
         min-width: 100%;
         width: 100%;
-    }
-
-    .navbar-collapse .dropdown-menu.mega.show {
-        display: grid;
-        grid-template-columns: 1fr;
     }
 
     .dropdown-menu .dropdown-item {
@@ -178,42 +165,33 @@ section {
     }
 }
 
-@media (min-width: 768px) and (max-width: 1199px) {
-    .navbar-collapse .dropdown-menu.mega.show {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
 
-
-/* ================= CAROUSEL STACKED BOTTOM ================= */
-
-#carouselStackedBottom {
+#heroCarousel {
     width: 100%;
     overflow: hidden;
     margin: 0;
     padding: 0;
 }
 
-#carouselStackedBottom .carousel-inner {
+#heroCarousel .carousel-inner {
     border-radius: 14px;
 }
 
-#carouselStackedBottom .carousel-item img {
+#heroCarousel .carousel-item img {
     width: 100%;
     height: auto;
     object-fit: contain;
-    display: fit-content;
     object-position: center;
 }
 
-#carouselStackedBottom .carousel-control-prev,
-#carouselStackedBottom .carousel-control-next {
+#heroCarousel .carousel-control-prev,
+#heroCarousel .carousel-control-next {
     width: 48px;
-    opacity: 0.9;
+    opacity: 0.5;
 }
 
-#carouselStackedBottom .carousel-control-prev-icon,
-#carouselStackedBottom .carousel-control-next-icon {
+#heroCarousel .carousel-control-prev-icon,
+#heroCarousel .carousel-control-next-icon {
     width: 42px;
     height: 42px;
     border-radius: 50%;
@@ -221,184 +199,276 @@ section {
     background-size: 55% 55%;
 }
 
-#carouselStackedBottom .carousel-indicators button {
+#heroCarousel .carousel-indicators button {
     width: 10px;
     height: 10px;
     border-radius: 50%;
 }
 
 @media (min-width: 768px) {
-    #carouselStackedBottom .carousel-inner {
+    #heroCarousel .carousel-inner {
         border-radius: 24px;
     }
 }
 
 @media (max-width: 767px) {
 
-    #carouselStackedBottom .carousel-control-prev,
-    #carouselStackedBottom .carousel-control-next {
+    #heroCarousel .carousel-control-prev,
+    #heroCarousel .carousel-control-next {
         width: 38px;
+        opacity: 0;
     }
 
-    #carouselStackedBottom .carousel-control-prev-icon,
-    #carouselStackedBottom .carousel-control-next-icon {
+    #heroCarousel .carousel-control-prev-icon,
+    #heroCarousel .carousel-control-next-icon {
         width: 32px;
         height: 32px;
     }
 }
 
-
-.slide {
-    height: clamp(320px, 38vw, 540px);
-    display: flex;
-    align-items: center;
-    color: #fff;
-    background: linear-gradient(90deg, #062c54cc, #062c5433), var(--img) center/cover, linear-gradient(120deg, #0b4a8b, #3a8fc4)
+/* ==========================================================================
+   5. SPECIALITIES & ESTIMATE FORM SECTION
+   ========================================================================== */
+.specialties-bg-circle {
+    width: 420px;
+    height: 420px;
+    background-color: #f3f8fc;
+    top: 45%;
+    left: 32%;
 }
 
-.slide h2 {
-    color: #fff;
-    font-size: clamp(1.8rem, 4vw, 3.2rem);
-    max-width: 640px
+.specialties-bg-plus-top {
+    font-size: 64px;
+    color: #bfe0fc;
+    top: 26%;
+    right: 32%;
 }
 
-.side {
-    position: fixed;
-    right: 0;
-    top: 38%;
-    z-index: 1000;
-    display: flex;
-    flex-direction: column;
-    gap: 2px
+.specialties-bg-plus-bottom {
+    font-size: 56px;
+    color: #bfe0fc;
+    bottom: 0;
+    left: 4%;
 }
 
-.side a {
-    background: var(--blue);
-    color: #fff;
-    padding: 10px 13px;
-    display: flex;
-    align-items: center;
-    border-radius: 6px 0 0 6px;
-    align-self: flex-end
-}
-
-.side a:hover {
-    background: var(--red)
-}
-
-.side span {
-    max-width: 0;
-    overflow: hidden;
-    white-space: nowrap;
-    transition: .3s
-}
-
-.side a:hover span,
-.side a:focus span {
-    max-width: 180px;
-    margin-left: 8px
-}
-
-.spec-card {
+.specialty-card {
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.spec-card:hover {
+.specialty-card:hover {
     transform: translateY(-3px);
-    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, 0.1) !important;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1) !important;
 }
 
-.msg {
-    margin: 10px 0 0;
-    font-size: 13px
+.specialty-title {
+    color: var(--brand-teal);
+    font-size: 18px;
 }
 
-.stats {
-    background: #ff914d;
+.estimate-captcha-check {
+    width: 22px;
+    height: 22px;
+}
+
+.estimate-captcha-label {
+    font-size: 9px;
+}
+
+/* ==========================================================================
+   6. HOSPITAL STATISTICS BANNER
+   ========================================================================== */
+.stats-banner {
+    background-color: var(--brand-orange-accent);
     color: #fff;
 }
 
-.doc-photo {
+/* ==========================================================================
+   7. OUR DOCTORS SECTION
+   ========================================================================== */
+.doctor-photo {
     aspect-ratio: 1 / 0.88;
+    border: 3px solid var(--brand-teal-deep);
 }
 
-.doc-photo img {
+.doctor-photo img {
     object-position: top center;
 }
 
-.doc-actions {
+.doctor-actions {
     transform: translateX(-50%);
     z-index: 2;
     transition: opacity 0.25s ease, transform 0.25s ease;
 }
 
+.doctor-action-btn {
+    width: 36px;
+    height: 36px;
+    background-color: var(--brand-orange-accent);
+}
+
+.doctor-actions a:hover {
+    filter: brightness(0.92);
+}
+
+.doctor-name,
+.doctor-role {
+    color: var(--brand-teal-deep);
+}
+
 @media (hover: hover) and (min-width: 992px) {
-    .doc-actions {
+    .doctor-actions {
         opacity: 0;
         transform: translate(-50%, 8px);
     }
 
-    .doc-card:hover .doc-actions,
-    .doc-card:focus-within .doc-actions {
+    .doctor-card:hover .doctor-actions,
+    .doctor-card:focus-within .doctor-actions {
         opacity: 1;
         transform: translate(-50%, 0);
     }
 }
 
-.doc-actions a:hover {
-    filter: brightness(0.92);
+/* ==========================================================================
+   8. DOWNLOAD APP SECTION & PHONE MOCKUPS
+   ========================================================================== */
+.app-download-section {
+    background: linear-gradient(120deg, #f7f9fb 0%, #fcf4ec 55%, #f4f8f7 100%);
 }
 
-.blog-card {
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
+.app-download-heading {
+    color: var(--app-heading-navy);
 }
 
-.blog-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 .5rem 1.25rem rgba(0, 0, 0, 0.1) !important;
+.btn-google-play {
+    background-color: var(--app-play-green);
 }
 
-.quick-bar i {
+.btn-app-store {
+    background-color: var(--app-store-navy);
+}
+
+.app-store-caption {
+    font-size: 11px;
+}
+
+.phone-mockup {
+    width: 192px;
+}
+
+.phone-screen {
+    min-height: 360px;
+}
+
+.phone-notch {
+    width: 64px;
+    height: 10px;
+}
+
+.phone-app-header {
+    background-color: var(--app-teal);
+    font-size: 10px;
+}
+
+.phone-app-badge {
+    font-size: 8px;
+}
+
+.phone-app-body {
+    font-size: 9px;
+}
+
+.phone-records-body {
+    font-size: 8px;
+}
+
+.phone-prompt-pill {
+    background-color: var(--app-teal);
+    font-size: 8px;
+}
+
+.phone-metric-card {
+    background-color: var(--app-metric-red);
+}
+
+.phone-assessment-text {
+    font-size: 7.5px;
+}
+
+.phone-feature-grid {
+    font-size: 7px;
+}
+
+.phone-section-footer {
+    font-size: 8px;
+}
+
+.phone-family-label {
+    font-size: 7px;
+}
+
+/* ==========================================================================
+   9. HEALTH BLOGS SECTION
+   ========================================================================== */
+.blog-category-badge {
+    background-color: var(--brand-teal-badge);
+    font-size: small;
+}
+
+.blog-meta-icon {
+    color: var(--brand-teal-badge);
+}
+
+/* ==========================================================================
+   10. FIXED BOTTOM QUICK ACTION BAR
+   ========================================================================== */
+.quick-action-bar {
+    background-color: var(--brand-orange-accent);
+}
+
+.quick-action-bar i {
     font-size: clamp(1.15rem, 2.5vw, 1.85rem);
 }
 
-.quick-bar span {
+.quick-action-bar span {
     font-size: clamp(0.68rem, 1.3vw, 0.95rem);
     line-height: 1.2;
 }
 
-.quick-bar a:hover {
+.quick-action-bar a:hover {
     opacity: 0.85;
 }
 
-footer {
-    background-color: #195e56;
+/* ==========================================================================
+   11. SITE FOOTER
+   ========================================================================== */
+.site-footer {
+    background-color: var(--footer-bg);
     padding-bottom: 110px;
+    /* Leaves space above the fixed bottom quick-action bar */
 }
 
-footer a:hover {
-    color: #ff914d !important;
+.site-footer a:hover {
+    color: var(--brand-orange-accent) !important;
 }
 
-@media(max-width:1199px) {
-    .navbar-collapse {
-        max-height: 70vh;
-        overflow-y: auto
-    }
+.footer-contact-icon {
+    color: var(--brand-orange-accent);
 }
 
-@media(max-width:767px) {
-    section {
-        padding: 44px 0
-    }
-
-    .side {
-        display: none
-    }
+.footer-nabh-badge {
+    width: 68px;
+    height: 68px;
 }
 
-@media(prefers-reduced-motion:reduce) {
+.footer-heading {
+    border-color: var(--brand-orange-accent) !important;
+}
+
+/* ==========================================================================
+   12. ACCESSIBILITY
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
     * {
-        transition: none !important
+        transition: none !important;
     }
 }
