@@ -13,8 +13,6 @@
     --app-heading-navy: #051d33;
     --app-play-green: #0d9e77;
     --app-store-navy: #061c33;
-    --app-teal: #0b8e6b;
-    --app-metric-red: #e84848;
 }
 
 body {
@@ -226,9 +224,6 @@ a {
     }
 }
 
-/* ==========================================================================
-   5. SPECIALITIES & ESTIMATE FORM SECTION
-   ========================================================================== */
 .specialties-bg-circle {
     width: 420px;
     height: 420px;
@@ -274,17 +269,13 @@ a {
     font-size: 9px;
 }
 
-/* ==========================================================================
-   6. HOSPITAL STATISTICS BANNER
-   ========================================================================== */
+
 .stats-banner {
     background-color: var(--brand-orange-accent);
     color: #fff;
 }
 
-/* ==========================================================================
-   7. OUR DOCTORS SECTION
-   ========================================================================== */
+
 .doctor-photo {
     aspect-ratio: 1 / 0.88;
     border: 3px solid var(--brand-teal-deep);
@@ -329,7 +320,7 @@ a {
 }
 
 /* ==========================================================================
-   8. DOWNLOAD APP SECTION & PHONE MOCKUPS
+   8. DOWNLOAD APP SECTION
    ========================================================================== */
 .app-download-section {
     background: linear-gradient(120deg, #f7f9fb 0%, #fcf4ec 55%, #f4f8f7 100%);
@@ -351,59 +342,9 @@ a {
     font-size: 11px;
 }
 
-.phone-mockup {
-    width: 192px;
-}
-
-.phone-screen {
-    min-height: 360px;
-}
-
-.phone-notch {
-    width: 64px;
-    height: 10px;
-}
-
-.phone-app-header {
-    background-color: var(--app-teal);
-    font-size: 10px;
-}
-
-.phone-app-badge {
-    font-size: 8px;
-}
-
-.phone-app-body {
-    font-size: 9px;
-}
-
-.phone-records-body {
-    font-size: 8px;
-}
-
-.phone-prompt-pill {
-    background-color: var(--app-teal);
-    font-size: 8px;
-}
-
-.phone-metric-card {
-    background-color: var(--app-metric-red);
-}
-
-.phone-assessment-text {
-    font-size: 7.5px;
-}
-
-.phone-feature-grid {
-    font-size: 7px;
-}
-
-.phone-section-footer {
-    font-size: 8px;
-}
-
-.phone-family-label {
-    font-size: 7px;
+.app-preview-img {
+    max-height: 380px;
+    width: auto;
 }
 
 /* ==========================================================================
@@ -418,9 +359,6 @@ a {
     color: var(--brand-teal-badge);
 }
 
-/* ==========================================================================
-   10. FIXED BOTTOM QUICK ACTION BAR
-   ========================================================================== */
 .quick-action-bar {
     background-color: var(--brand-orange-accent);
 }
@@ -438,13 +376,10 @@ a {
     opacity: 0.85;
 }
 
-/* ==========================================================================
-   11. SITE FOOTER
-   ========================================================================== */
 .site-footer {
     background-color: var(--footer-bg);
     padding-bottom: 110px;
-    /* Leaves space above the fixed bottom quick-action bar */
+
 }
 
 .site-footer a:hover {
@@ -464,9 +399,7 @@ a {
     border-color: var(--brand-orange-accent) !important;
 }
 
-/* ==========================================================================
-   12. ACCESSIBILITY
-   ========================================================================== */
+
 @media (prefers-reduced-motion: reduce) {
     * {
         transition: none !important;
